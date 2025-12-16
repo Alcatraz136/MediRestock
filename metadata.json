@@ -1,0 +1,8 @@
+
+{
+  "name": "MediRestock EMS",
+  "description": "Eine professionelle App für Rettungskräfte zur präzisen Verfolgung von verbrauchtem medizinischem Material während eines Einsatzes, inklusive intelligenter Nachfüll-Checklisten.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

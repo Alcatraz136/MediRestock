@@ -1,0 +1,10 @@
+You are Gemini CLI. I have a React app from Google AI Stdudio (MediRestock) with App.tsx and package.json
+
+Your job: 
+1. Inside my current folder, set it up as an Expo React Native project called "MediRestock". Do not try to create a new folder outside this one.
+2. Replace the starter App.tsx with my AI Studio App.tsx.
+3. Merge dependencies and install them.
+4. Run "expo prebuild" so I get andoid/ and ios/ folders.
+5. Use package name: com.nana.calculator.
+6. Verify gradle and AndroidManifest are correct and error-free. 
+7. Stop after confirming the android/ folder is fully ready for Android Studio
